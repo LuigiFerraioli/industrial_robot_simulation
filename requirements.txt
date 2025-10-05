@@ -1,0 +1,7 @@
+matplotlib>=3.0
+numpy==1.24.4
+six>=1.15
+scipy>=1.6
+ikpy>=3.3.3 
+pytest==6.2.5
+PyQt6==6.9.1
